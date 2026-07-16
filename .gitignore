@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and runtime files
+logs/
+run/
+*.log
+*.pid
+
+# Local model files
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Large generated data
+data/raw/
+data/processed/
+data/embeddings/
+data/conversations/
+data/reports/
+
+# Keep evaluation cases versioned
+!data/
+!data/evaluation/
+!data/evaluation/*.jsonl
+!data/evaluation/*.json
+
+# Elasticsearch / Docker volumes
+elasticsearch-data/
+esdata/
+docker-data/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.ipynb_checkpoints/
+
+# OS / shell history
+.history
+data/interim/
+*.npy
+*.bak
